@@ -11,4 +11,6 @@ app.use(/.*-[0-9a-f]{10}\..*/, (req, res, next) => {
   next()
 })
 ```
+
+De font van de website heb ik ingeladen via de head van de website. Ik heb mijn font namelijk van Google Fonts. In de link is het mogelijk om display=swap aan te zetten, zodat eerst een fall-back font geladen wordt als het echte font nog niet gedownload is.
  
